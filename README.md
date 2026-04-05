@@ -1,2 +1,1 @@
-# Chud-1
-CHUD-1
+hey this is a fantastic way to schedule coffee chats, easily, effectively, and safely. 
